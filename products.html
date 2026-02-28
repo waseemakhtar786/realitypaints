@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Paint Products - Reality Paints Pune</title>
+    <meta name="description" content="Explore Reality Paints' extensive product range: primers, emulsions, putties, and specialty coatings. High-performance paints for every surface.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/paint-brush.png">
+    <style>
+        /* Additional styles for product tables */
+        .product-specs {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+        .product-specs td {
+            padding: 8px 5px;
+            border-bottom: 1px solid #eee;
+        }
+        .product-specs td:first-child {
+            font-weight: 600;
+            color: var(--secondary);
+            width: 40%;
+        }
+        .product-specs tr:last-child td {
+            border-bottom: none;
+        }
+        .product-category {
+            margin: 60px 0 30px;
+            font-size: 2rem;
+            color: var(--secondary);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        .product-category::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+        }
+        .brand-note {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            font-style: italic;
+            border-left: 5px solid var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="Images/logo (2).jpg" alt="Reality Paints Logo" class="logo-img" height="50px" width="55px">
+                <div class="logo-text">
+                    <h1>REALITY <span>PAINTS</span></h1>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li>Products</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Quality Paints & Coatings</h2>
+                <p>Reality Paints brings you a comprehensive range of decorative and industrial paints. Every product is rigorously tested for international quality standards.</p>
+            </div>
+
+            <!-- ========== PRIMERS ========== -->
+            <h2 class="product-category" id="primers">Primers</h2>
+            <div class="services-grid">
+                <!-- Dura Exterior-Interior Primer -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fill-drip"></i>
+                    </div>
+                    <h3>Dura Exterior-Interior Primer</h3>
+                    <p>Acrylic co-polymer emulsion primer suitable for all exterior & interior walls. Provides excellent adhesion and sealing.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Plasters, Concrete, Asbestos Sheets</td></tr>
+                        <tr><td>Method of Application</td><td>Brush or Roller</td></tr>
+                        <tr><td>Thinning</td><td>50% by volume</td></tr>
+                        <tr><td>Coverage</td><td>75-90 sq.ft./litre/coat</td></tr>
+                        <tr><td>Packing Available</td><td>20 Ltr, 10 Ltr, 4 Ltr, 1 Ltr, 20 Ltr (Bag)</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- Power Exterior-Interior Primer -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fill-drip"></i>
+                    </div>
+                    <h3>Power Exterior-Interior Primer</h3>
+                    <p>High-performance acrylic co-polymer primer for enhanced coverage and durability on exterior & interior walls.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Plasters, Concrete, Asbestos Sheets</td></tr>
+                        <tr><td>Method of Application</td><td>Brush or Roller</td></tr>
+                        <tr><td>Thinning</td><td>50% by volume</td></tr>
+                        <tr><td>Coverage</td><td>110 sq.ft./litre/coat</td></tr>
+                        <tr><td>Packing Available</td><td>20 Ltr, 10 Ltr, 4 Ltr, 1 Ltr</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- 3D Primer / Emulsion -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fill-drip"></i>
+                    </div>
+                    <h3>3D Primer / Emulsion</h3>
+                    <p>Versatile product suitable as both primer and emulsion. Ideal for interior/exterior surfaces.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Plasters, Concrete, Asbestos Sheets</td></tr>
+                        <tr><td>Method of Application</td><td>Brush or Roller</td></tr>
+                        <tr><td>Thinning</td><td>50% by volume</td></tr>
+                        <tr><td>Coverage (Primer)</td><td>75-90 sq.ft./litre/coat</td></tr>
+                        <tr><td>Coverage (Emulsion)</td><td>100 sq.ft./litre/coat</td></tr>
+                        <tr><td>Packing Available</td><td>20 Ltr, 10 Ltr, 4 Ltr, 1 Ltr</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+            </div>
+
+            <!-- ========== EMULSIONS ========== -->
+            <h2 class="product-category" id="emulsions">Emulsions</h2>
+            <div class="services-grid">
+                <!-- Goodwall Premium Metallic Emulsion -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>Goodwall Premium Metallic Emulsion</h3>
+                    <p>100% acrylic emulsion with metallic sheen. Low VOC, odourless, anti‑bacterial, and highly washable.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Plasters, Concrete, Asbestos Sheets</td></tr>
+                        <tr><td>Method of Application</td><td>Brush or Roller</td></tr>
+                        <tr><td>Thinning</td><td>20-30% by volume</td></tr>
+                        <tr><td>Coverage</td><td>75-90 sq.ft./litre/coat</td></tr>
+                        <tr><td>Packing Available</td><td>20 Ltr, 10 Ltr, 4 Ltr, 1 Ltr, 500 ml, 100 ml, 50 ml</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- Osean Interior Tractor Emulsion -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>Osean Interior Tractor Emulsion</h3>
+                    <p>Smooth matt finish interior emulsion. Offers 50% more coverage than distempers.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Interior Plasters, Concrete, Asbestos Sheets</td></tr>
+                        <tr><td>Method of Application</td><td>2 Coat Primer, 1 Coat Putty, 2-3 Coats Paint</td></tr>
+                        <tr><td>Primer Recommended</td><td>Dura Interior-Exterior Primer</td></tr>
+                        <tr><td>Coverage</td><td>80-90 sq.ft./litre/coat</td></tr>
+                        <tr><td>Finish</td><td>Smooth Matt</td></tr>
+                        <tr><td>Packing Available</td><td>20 Ltr, 10 Ltr, 4 Ltr, 1 Ltr, 500 ml, 100 ml, 50 ml</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+            </div>
+
+            <!-- ========== PUTTIES ========== -->
+            <h2 class="product-category" id="putties">Putties</h2>
+            <div class="services-grid">
+                <!-- Wall Putty (Cement based) -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fill"></i>
+                    </div>
+                    <h3>Wall Putty (Cement Based)</h3>
+                    <p>White cement based putty in powder form. Provides a hard, durable, waterproof surface.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Concrete Walls</td></tr>
+                        <tr><td>Primer Required</td><td>No primer needed</td></tr>
+                        <tr><td>Coverage</td><td>8-10 sq.ft./kg</td></tr>
+                        <tr><td>Finish</td><td>Smooth</td></tr>
+                        <tr><td>Packing Available</td><td>25 kg, 5 kg, 1 kg (Bag)</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- Good Wall Acrylic Putty -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fill"></i>
+                    </div>
+                    <h3>Good Wall Acrylic Putty</h3>
+                    <p>Acrylic copolymer emulsion putty for filling and levelling surfaces prior to painting.</p>
+                    <table class="product-specs">
+                        <tr><td>Area of Application</td><td>Concrete Walls, Plasters</td></tr>
+                        <tr><td>Primer Required</td><td>Exterior-Interior Primer</td></tr>
+                        <tr><td>Coverage</td><td>7-8 sq.ft./kg/coat</td></tr>
+                        <tr><td>Finish</td><td>Smooth</td></tr>
+                        <tr><td>Packing Available</td><td>20 kg, 40 kg (Bag)</td></tr>
+                    </table>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+            </div>
+
+            <!-- ========== ZEMAX SPECIALTY COATINGS ========== -->
+            <h2 class="product-category">Specialty Coatings (Zemax Paints)</h2>
+            <div class="brand-note">
+                <p><strong>Zemax Paints</strong> – a specialized division of Reality Paints offering high-performance industrial and protective coatings.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Epoxy Paint & Primer -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Epoxy Paint & Primer</h3>
+                    <p>Two-component epoxy coatings for heavy-duty protection on metal and concrete surfaces. Excellent chemical and abrasion resistance.</p>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- PU Paint & Primer -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>PU Paint & Primer</h3>
+                    <p>Polyurethane coatings with outstanding UV resistance and gloss retention. Ideal for automotive and industrial applications.</p>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- Acrylic Paints -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Acrylic Paints</h3>
+                    <p>Water-based acrylic enamels for general purpose painting. Fast drying and durable.</p>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+
+                <!-- Synthetic Enamel Paints -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Synthetic Enamel Paints</h3>
+                    <p>Oil-based enamel for high-gloss finish on wood and metal. Resistant to weather and wear.</p>
+                    <a href="contact.html" class="btn" style="margin-top:15px;">Enquire Now</a>
+                </div>
+            </div>
+
+            <!-- ========== PRIMATECH PRODUCTS ========== -->
+            <h2 class="product-category">PrimaTech High-Performance Coatings</h2>
+            <div class="brand-note">
+                <p><strong>PrimaTech</strong> by Quality Goods Company – advanced formulations for modern surfaces, available exclusively through Reality Paints.</p>
+            </div>
+            <div class="services-grid">
+                <!-- PU Hybrid Coating -->
+                <div class="service-card" id="pu-hybrid">
+                    <div class="service-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Prima Tech PU Hybrid Coating</h3>
+                    <p><strong>PU Hybrid Polymer base / fiber reinforced</strong><br>UV resistant, anti‑algae & anti‑fungus. Reduces heat by up to 10°C. Ideal for terraces, concrete, and tile surfaces.</p>
+                    <ul style="text-align:left; margin:15px 0; list-style:disc; padding-left:20px; color:var(--gray);">
+                        <li>Heat reduction up to 10°C</li>
+                        <li>UV protection & anti‑fungal</li>
+                        <li>Apply on cement, concrete, tiles</li>
+                    </ul>
+                    <a href="contact.html" class="btn" style="margin-top:10px;">Enquire Now</a>
+                </div>
+
+                <!-- Wall Care Putty -->
+                <div class="service-card" id="wall-putty">
+                    <div class="service-icon">
+                        <i class="fas fa-fill"></i>
+                    </div>
+                    <h3>Prima Tech Wall Care Cement Putty</h3>
+                    <p>White cement based putty that forms a smooth finish coat, covering unevenness and pinholes on plastered surfaces. Perfect base for paints.</p>
+                    <ul style="text-align:left; margin:15px 0; list-style:disc; padding-left:20px; color:var(--gray);">
+                        <li>Covers unevenness & pinholes</li>
+                        <li>Makes walls ready for painting</li>
+                        <li>White cement based</li>
+                    </ul>
+                    <a href="contact.html" class="btn" style="margin-top:10px;">Enquire Now</a>
+                </div>
+
+                <!-- PRIMATEX Textures -->
+                <div class="service-card" id="textures">
+                    <div class="service-icon">
+                        <i class="fas fa-border-all"></i>
+                    </div>
+                    <h3>PRIMATEX Textures</h3>
+                    <p>High‑performance coating for roof tiles, Kerala bricks, and non‑porous baked clay tiles. Offers high washability and long‑lasting vibrant look.</p>
+                    <ul style="text-align:left; margin:15px 0; list-style:disc; padding-left:20px; color:var(--gray);">
+                        <li>For tiles & clay bricks</li>
+                        <li>High washability</li>
+                        <li>Rich, vibrant finish</li>
+                    </ul>
+                    <a href="contact.html" class="btn" style="margin-top:10px;">Enquire Now</a>
+                </div>
+            </div>
+
+            <!-- Company Background -->
+            <div style="margin-top:60px; background:var(--light); padding:40px; border-radius:15px;">
+                <h3 style="color:var(--secondary); font-size:2rem; margin-bottom:20px;">About Reality Paints</h3>
+                <p style="font-size:1.1rem; margin-bottom:20px;">Reality Paints has been processing and manufacturing a wide array of paints and primers. Founded by Sachin LAXMINARAYAN JINDAL in association with Roshanlal Garg, we are a leading unit producing EXPORT QUALITY paints of all types – cement‑based, water‑based, and oil‑based.</p>
+                <p style="font-size:1.1rem;">Our products are used across industrial and household sectors, and every batch is tested in our in‑house laboratory to ensure international quality standards. With a strong distribution network of over 500 retailers across Maharashtra, we take pride in delivering durability, aesthetics, and customer satisfaction.</p>
+                <p style="font-size:1.1rem; margin-top:20px;">Under our specialized division Zemax Paints, we offer Epoxy, PU, Acrylic, and Synthetic Enamel coatings for industrial applications.</p>
+                <div style="margin-top:30px;">
+                    <a href="contact.html" class="btn btn-secondary">Contact Us for Bulk Orders</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>REALITY PAINTS</h2>
+                    <p>Professional painting services and premium products with a commitment to quality and customer satisfaction.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="gallery.html">Project Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h3>Our Products</h3>
+                    <ul>
+                        <li><a href="#pu-hybrid">PU Hybrid Coating</a></li>
+                        <li><a href="#wall-putty">Wall Care Putty</a></li>
+                        <li><a href="#textures">PRIMATEX Textures</a></li>
+                        <li><a href="#primers">Dura Primer</a></li>
+                        <li><a href="#emulsions">Goodwall Emulsion</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Gat No. 80/1C, Autadewadi Road, Near Handewadi Chowk, Autadewadi, Pune, Maharashtra 412308</p>
+                    <p><i class="fas fa-phone-alt"></i> +91 9822057474</p>
+                    <p><i class="fas fa-envelope"></i> info@realitypaints.in</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; <span class="current-year">2025</span> Reality Paints. All Rights Reserved ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919822057474?text=Hello%20Reality%20Paints,%20I%20would%20like%20to%20know%20more%20about%20your%20products." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
